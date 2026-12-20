@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jannat Fashion Hub</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #292238;
+}
+header {
+  background: linear-gradient(120deg,#382544,#804e79);
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+header h1 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  margin: 0;
+}
+header p {
+  margin-bottom: 0;
+}
+nav {
+  text-align: center;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+nav a {
+  color: #713d72;
+  text-decoration: none;
+  margin: 10px;
+  font-weight: bold;
+}
+.intro {
+  text-align: center;
+  padding: 25px 10px;
+}
+.products {
+  width: 94%;
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+  padding-bottom: 40px;
+}
+.card {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 4px 12px #0001;
+}
+.card img {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+}
+.card h3 {
+  font-size: 17px;
+}
+.price {
+  color: #713d72;
+  font-size: 22px;
+  font-weight: bold;
+}
+.order {
+  display: block;
+  background: #16864a;
+  color: white;
+  text-decoration: none;
+  padding: 12px;
+  margin: 12px;
+  border-radius: 7px;
+  font-weight: bold;
+}
+.about {
+  background: #f7eef5;
+  padding: 30px 15px;
+  text-align: center;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+}
+@media(max-width:500px) {
+  .products {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 10px;
+  }
+  .card img {
+    height: 230px;
+  }
+  .card h3 {
+    font-size: 14px;
+  }
+  .order {
+    font-size: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Jannat Fashion Hub</h1>
+<p>Beautiful Styles | Elegant Fashion</p>
+</header>
+
+<nav>
+<a href="#collection">Collection</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="intro">
+<h2>Our Latest Collection</h2>
+<p>Beautiful Pakistani Women's Dresses</p>
+<p>All Dresses Price: Rs. 3,200</p>
+</section>
+
+<main class="products" id="collection">
+
+<div class="card">
+<img src="images/product-1.jpg" alt="Navy Blue Suit">
+<h3>Navy Blue Embroidered Suit</h3>
+<p class="price">Rs. 3,200</p>
+<a class="order" href="https://wa.me/923135520648?text=I%20want%20Navy%20Blue%20Suit" target="_blank">Order on WhatsApp</a>
+</div>
+
+<div class="card">
+<img src="images/product-2.jpg" alt="Purple Suit">
+<h3>Purple Embroidered Suit</h3>
+<p class="price">Rs. 3,200</p>
+<a class="order" href="https://wa.me/923135520648?text=I%20want%20Purple%20Suit" target="_blank">Order on WhatsApp</a>
+</div>
+
+<div class="card">
+<img src="images/product-3.jpg" alt="Beige Maroon Suit">
+<h3>Beige & Maroon Suit</h3>
+<p class="price">Rs. 3,200</p>
+<a class="order" href="https://wa.me/923135520648?text=I%20want%20Beige%20Maroon%20Suit" target="_blank">Order on WhatsApp</a>
+</div>
+
+<div class="card">
+<img src="images/product-4.jpg" alt="White Pink Suit">
+<h3>White & Pink Suit</h3>
+<p class="price">Rs. 3,200</p>
+<a class="order" href="https://wa.me/923135520648?text=I%20want%20White%20Pink%20Suit" target="_blank">Order on WhatsApp</a>
+</div>
+
+<div class="card">
+<img src="images/product-5.jpg" alt="Maroon Cream Suit">
+<h3>Maroon & Cream Suit</h3>
+<p class="price">Rs. 3,200</p>
+<a class="order" href="https://wa.me/923135520648?text=I%20want%20Maroon%20Cream%20Suit" target="_blank">Order on WhatsApp</a>
+</div>
+
+<div class="card">
+<img src="images/product-6.jpg" alt="Teal Blue Suit">
+<h3>Teal Blue Suit</h3>
+<p class="price">Rs. 3,200</p>
+<a class="order" href="https://wa.me/923135520648?text=I%20want%20Teal%20Blue%20Suit" target="_blank">Order on WhatsApp</a>
+</div>
+
+<div class="card">
+<img src="images/product-7.jpg" alt="Purple Fabric">
+<h3>Purple 3 Piece Fabric</h3>
+<p class="price">Rs. 3,200</p>
+<a class="order" href="https://wa.me/923135520648?text=I%20want%20Purple%20Fabric" target="_blank">Order on WhatsApp</a>
+</div>
+
+<div class="card">
+<img src="images/product-8.jpg" alt="Red Fabric">
+<h3>Red 3 Piece Fabric</h3>
+<p class="price">Rs. 3,200</p>
+<a class="order" href="https://wa.me/923135520648?text=I%20want%20Red%20Fabric" target="_blank">Order on WhatsApp</a>
+</div>
+
+<div class="card">
+<img src="images/product-9.jpg" alt="Mustard Fabric">
+<h3>Mustard 3 Piece Fabric</h3>
+<p class="price">Rs. 3,200</p>
+<a class="order" href="https://wa.me/923135520648?text=I%20want%20Mustard%20Fabric" target="_blank">Order on WhatsApp</a>
+</div>
+
+</main>
+
+<section class="about" id="contact">
+<h2>Contact Us</h2>
+<p>Order your favourite dress directly on WhatsApp.</p>
+<p><b>03135520648</b></p>
+<a class="order" href="https://wa.me/923135520648" target="_blank">
+Chat on WhatsApp
+</a>
+</section>
+
+<footer>
+© 2026 Jannat Fashion Hub
+</footer>
+
+</body>
+</html>
